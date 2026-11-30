@@ -99,7 +99,8 @@
     { "name": "Deep Learning", "link": "/certs/DeepLearning.pdf" },
     { "name": "TensorFlow", "link": "/certs/Tensorflow.pdf" },
     { "name": "RAG Certification", "link": "/certs/RagCertification.pdf" },
-    { "name": "Agentic AI", "link": "/certs/AgenticAI.pdf" }
+    { "name": "Agentic AI", "link": "/certs/AgenticAI.pdf" },
+    { "name": "LLM Deployment", "link": "/certs/LLMDeployment.pdf" }
   ],
   "skills": {
     "categories": [
