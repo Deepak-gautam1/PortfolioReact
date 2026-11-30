@@ -1,4 +1,4 @@
-import{r as n,f as y,j as e,m as a}from"./vendor-framer-Bu2lFwAk.js";import{C as v}from"./card-CGiF4nCZ.js";import{B as k}from"./badge-tRrkUhFo.js";import{c as f,p as l}from"./index-CMn7mYeA.js";import"./vendor-react-vtvkNrF5.js";import"./vendor-router-Bdm3JOtr.js";import"./vendor-query-CoMIJWSF.js";import"./vendor-supabase-tqcz9wct.js";import"./vendor-lenis-CeYDorwZ.js";/**
+import{r as n,f as y,j as e,m as a}from"./vendor-framer-Bu2lFwAk.js";import{C as v}from"./card-BQ_O-T-b.js";import{B as k}from"./badge-B5O4n2aY.js";import{c as f,p as l}from"./index-C8FpWHFW.js";import"./vendor-react-vtvkNrF5.js";import"./vendor-router-Bdm3JOtr.js";import"./vendor-query-CoMIJWSF.js";import"./vendor-supabase-tqcz9wct.js";import"./vendor-lenis-CeYDorwZ.js";/**
  * @license lucide-react v0.525.0 - ISC
  *
  * This source code is licensed under the ISC license.
